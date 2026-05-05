@@ -211,8 +211,8 @@ vendor/bin/pest
 
 ## Requirements
 
-- PHP 8.1+
-- Laravel 10.0+ or 11.0+
+- PHP 8.3+
+- Laravel 10.0+, 11.0+, 12.0+, or 13.0+
 - n8n instance with API access
 
 ## License
